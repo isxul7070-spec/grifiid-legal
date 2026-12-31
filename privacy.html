@@ -200,16 +200,18 @@ footer a { color: var(--sub); }
 <p>You can withdraw consent at any time by turning a feature off or by deleting your account (section 5). Some things cannot be undone — a message you have already sent may have been read, saved or screenshotted by the person you sent it to.</p>
 <hr>
 <h2 id="3-who-else-handles-your-information">3. Who else handles your information</h2>
-<p>We use a small number of service providers to run the app. They process data on our instructions and are not permitted to use it for their own purposes.</p>
+<p>We use a small number of other services to run the app. <strong>Supabase</strong>, <strong>Expo</strong> and <strong>Google Firebase Cloud Messaging</strong> process data on our instructions and are not permitted to use it for their own purposes.</p>
+<p><strong>Photon</strong>, <strong>OpenStreetMap</strong> and <strong>Natural Resources Canada</strong> are independent public services. They do not work on our instructions, and each has its own privacy rules. <strong>Google Maps</strong> and <strong>GitHub</strong> also follow their own privacy policies.</p>
 <table>
   <thead><tr><th>Provider</th><th>What they handle</th><th>Where</th></tr></thead>
   <tbody>
     <tr><td><strong>Supabase</strong></td><td>Our database, file storage and sign-in. Nearly all of your information lives here</td><td>United States (AWS us-east-1)</td></tr>
     <tr><td><strong>Expo</strong> and <strong>Google Firebase Cloud Messaging</strong></td><td>Delivering push notifications. They receive the notification text and your device token</td><td>United States</td></tr>
     <tr><td><strong>Google Maps</strong></td><td>Drawing the map. Google receives map requests from your device when you open the map view</td><td>United States</td></tr>
-    <tr><td><strong>Natural Resources Canada Geolocator</strong></td><td>Turning a neighbourhood name into map coordinates when a listing is posted. This runs on our server, not your device, and we send only the place name — never anything about you</td><td>Canada</td></tr>
-    <tr><td><strong>OpenStreetMap Nominatim</strong></td><td>Turning a neighbourhood name into map coordinates when a listing is posted. This runs on our server, not your device, and we send only the place name — never anything about you</td><td>European Union</td></tr>
-    <tr><td><strong>Photon</strong> (photon.komoot.io), run by komoot</td><td>Suggesting Canadian cities and towns as you type in the search or in the city box of a listing, because the app's own list does not have every small town. Your device sends it the text you type there, and it sees your IP address, as any website does. We do not send your name, your email or anything about your account</td><td>European Union</td></tr>
+    <tr><td><strong>Natural Resources Canada Geolocator</strong></td><td>Turning the name of a neighbourhood or town into map coordinates. A place name can be sent when a listing is posted or edited, and also when someone picks a town on the Map. This runs on our server, not your device, and we send only the place name — never anything about you</td><td>Canada</td></tr>
+    <tr><td><strong>OpenStreetMap Nominatim</strong></td><td>Turning the name of a neighbourhood or town into map coordinates. A place name can be sent when a listing is posted or edited, and also when someone picks a town on the Map. This runs on our server, not your device, and we send only the place name — never anything about you</td><td>European Union</td></tr>
+    <tr><td><strong>Photon</strong> (photon.komoot.io), run by komoot</td><td>Suggesting Canadian cities and towns as you type in the search or in the city box of a listing, because the app's own list does not have every small town. Your device sends it the text you type there, and it sees your IP address, as any website does. We do not send your name, your email or anything about your account</td><td>komoot is a German company. We do not know where its servers are, so this may be processed outside Canada</td></tr>
+    <tr><td><strong>GitHub</strong></td><td>Hosting the public web page with this policy. GitHub sees the IP address of people who visit that page. The app itself sends nothing to GitHub</td><td>United States</td></tr>
   </tbody>
 </table>
 <p><strong>Where your information is stored.</strong> Our database and files are hosted by Supabase in the <strong>AWS us-east-1</strong> region, which is in the <strong>United States</strong>.</p>
